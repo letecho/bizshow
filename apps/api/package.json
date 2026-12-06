@@ -15,7 +15,7 @@
     "db:seed": "dotenv -e ../../.env -- prisma db seed"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.10.0",
+    "@anthropic-ai/sdk": "^1.17.0",
     "@aws-sdk/client-s3": "^3",
     "@aws-sdk/client-sesv2": "^3",
     "@aws-sdk/s3-request-presigner": "^3",
@@ -31,7 +31,7 @@
     "@fss/shared": "workspace:*",
     "@types/cors": "^2.8.17",
     "@types/express": "^5.0.0",
-    "@types/node": "^22.9.0",
+    "@types/node": "^22.20.7",
     "@types/supertest": "^7.2.1",
     "dotenv-cli": "^8",
     "prisma": "^5.22.0",
